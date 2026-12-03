@@ -160,3 +160,6 @@ GOAL = (False, "Likes", ("John", "Peanuts"))
 if __name__ == "__main__":
     result = resolution_prove(KB_CNF, GOAL)
     print(f"\nConclusion 'John likes peanuts' is PROVEN: {result}")
+
+
+
